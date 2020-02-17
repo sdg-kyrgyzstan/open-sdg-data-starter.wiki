@@ -1,1 +1,1 @@
-Welcome to the open-sdg-data-starter wiki!Kairat
+Welcome to the open-sdg-data-starter wiki!
